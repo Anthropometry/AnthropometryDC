@@ -1,0 +1,82 @@
+1
+00:00:00,000 --> 00:00:03,800
+Anthro Collect: getting started.
+
+2
+00:00:04,000 --> 00:00:07,800
+Open the link Ryan sends you on WhatsApp.
+
+3
+00:00:08,000 --> 00:00:12,800
+Android: use Chrome.
+iPhone: use Safari.
+
+4
+00:00:13,000 --> 00:00:18,800
+Android: ⋮ menu → Install app.
+
+5
+00:00:19,000 --> 00:00:25,800
+iPhone: Share → Add to Home Screen → Add.
+
+6
+00:00:26,000 --> 00:00:31,800
+On iPhone this also keeps your saved work safe.
+
+7
+00:00:32,000 --> 00:00:36,800
+Always open the app from its icon.
+
+8
+00:00:37,000 --> 00:00:41,800
+First time: Join with invite code.
+
+9
+00:00:42,000 --> 00:00:48,800
+Type the code, your phone number, your name
+and a 6-digit PIN. No email.
+
+10
+00:00:49,000 --> 00:00:53,800
+Don’t share your PIN with anyone.
+
+11
+00:00:54,000 --> 00:00:59,800
+Ryan approves you.
+Then tap Check again.
+
+12
+00:01:00,000 --> 00:01:05,800
+Which tape do you use?
+Choose the units on your tape.
+
+13
+00:01:06,000 --> 00:01:10,800
+Choose a second language, then Save.
+
+14
+00:01:11,000 --> 00:01:15,800
+Check this phone → Start the check.
+
+15
+00:01:16,000 --> 00:01:21,800
+Allow the camera.
+iPhone: allow Motion & Orientation too.
+
+16
+00:01:22,000 --> 00:01:27,800
+All four lines must be green.
+
+17
+00:01:28,000 --> 00:01:33,800
+A red line says what to do.
+Still red? Call Ryan.
+
+18
+00:01:34,000 --> 00:01:39,800
+Next time: Sign in with your phone number and PIN.
+
+19
+00:01:40,000 --> 00:01:45,800
+Five wrong PINs lock it for 15 minutes.
+Forgot your PIN? Call Ryan.
